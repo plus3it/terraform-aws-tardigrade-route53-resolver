@@ -10,18 +10,17 @@ No requirements.
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | n/a |
 
 ## Resources
 
-| Name | Type |
-|------|------|
+No resources.
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_domain_name"></a> [domain\_name](#input\_domain\_name) | DNS queries for this domain name are forwarded to the IP addresses specified using `target_ip` | `string` | n/a | yes |
 | <a name="input_name"></a> [name](#input\_name) | Name for the rule displayed in the Resolver dashboard in the Route 53 console | `string` | n/a | yes |
 | <a name="input_rule_type"></a> [rule\_type](#input\_rule\_type) | Type of resolver rule (valid values are: `FORWARD`, `RECURSIVE`, `SYSTEM`) | `string` | n/a | yes |
@@ -33,7 +32,7 @@ No requirements.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_resolver_rule"></a> [resolver\_rule](#output\_resolver\_rule) | Object containing the Route53 resolver rule |
 | <a name="output_resolver_rule_associations"></a> [resolver\_rule\_associations](#output\_resolver\_rule\_associations) | Map of Route53 resolver rule association objects |
 
